@@ -76,6 +76,11 @@ app.get('/subscription-linking/client-side', (req, res) => {
   res.redirect(301, '/subscription-linking');
 });
 
+// redirecting consolidated Favorites button demo url to the HTML demo
+app.get('/preferred-sources/button', (req, res) => {
+  res.redirect(301, '/preferred-sources/html');
+});
+
 // Boot the server
 console.log(
   `Booted at ${new Date().toUTCString()} at ${process.env.HOST}:${
